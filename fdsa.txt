@@ -4,6 +4,8 @@ made.porn##.paywall-content
 made.porn##.grid-item:remove-class(paywall-blurred)
 made.porn###age-verify
 made.porn##html, body:style(overflow: visible !important)
+made.porn##.grid-item:watch-attr(class):remove-class(paywall-blurred)
+made.porn##.grid-item.paywall-blurred:style(filter: none !important; opacity: 1 !important; pointer-events: auto !important; user-select: auto !important;)
 
 txxx.com###overlay
 txxx.com##.modal-age-verification
