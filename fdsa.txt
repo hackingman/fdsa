@@ -1,0 +1,23 @@
+! FUCK the DSA!
+
+made.porn##.paywall-content
+made.porn##.grid-item:remove-class(paywall-blurred)
+made.porn###age-verify
+made.porn##html, body:style(overflow: visible !important)
+
+txxx.com###overlay
+txxx.com##.modal-age-verification
+txxx.com##html,body:style(overflow-y: auto !important;)
+
+sex.com###newSite > div
+sex.com##.backdrop-blur-lg
+sex.com##[class*="group-data-[age-verification-required]"]
+sex.com##body[data-scroll-locked="1"]:remove-attr(data-scroll-locked)
+sex.com##body:remove-attr(/.+/)
+
+www.eporner.com##.agegate__stage
+
+www.freeones.com##.agegate__stage
+www.freeones.com###overlay
+www.freeones.com##.modal-age-verification
+www.freeones.com##html,body:style(overflow-y: auto !important;)
