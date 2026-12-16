@@ -33,7 +33,7 @@ The goal is a **better navigation experience**: less noise, more content.
 3. Scroll down and expand **Import**.
 4. Paste the raw URL of this list, for example:
 
-https://raw.githubusercontent.com/hackingman/fdsa/main/fdsa.txt
+https://raw.githubusercontent.com/hackingman/fdsa/refs/heads/master/fdsa.txt
 
 
 5. Click **Apply changes**.
